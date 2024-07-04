@@ -1,3 +1,4 @@
+[CONVERTIR](https://convertico.com/)
 - Capturer ou copier l’image de votre choix : Vous pouvez utiliser un outil de capture d’écran ou simplement copier l’image que vous souhaitez convertir en icône.
 - Convertir l’image en .ico : Pour cela, vous pouvez utiliser un logiciel de conversion d’images. Assurez-vous que l’image a une résolution appropriée (généralement 16x16, 32x32 ou 48x48 pixels) pour une icône.
 - Clic droit sur l’image : Une fois que vous avez l’image convertie, faites un clic droit dessus.
